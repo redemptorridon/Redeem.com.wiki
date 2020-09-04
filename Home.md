@@ -1,3 +1,5 @@
+
+***
 _****Welcome to the redeem-music- wiki!****_
 ***
 
@@ -8,3 +10,8 @@ _****Welcome to the redeem-music- wiki!****_
 
 [Buy Merchs ](https://teespring.com/stores/gr8-music-group)
 
+
+***
+
+***
+> 1. 
